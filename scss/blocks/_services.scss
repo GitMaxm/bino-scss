@@ -61,7 +61,7 @@
         height: 1px;
         max-width: 670px;
         width: 100%;
-        background-image: url("./../img/services/decor/line-horizon.png");
+        background: var(--color-black);
 
         top: 50%;
         left: 50%;
@@ -77,7 +77,7 @@
         position: absolute;
         height: 403px;
         width: 1px;
-        background-image: url("./../img/services/decor/line-vertical.png");
+        background: var(--color-black);
 
         top: 50%;
         left: 50%;
