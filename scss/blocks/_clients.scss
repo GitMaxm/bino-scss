@@ -1,10 +1,11 @@
+@use "../base/mixins" as *;
+
 .clients {
-    padding: 35px 0;
+    @include section;
 }
 
 .clients-wrapper {
-    border-bottom: 1px solid var(--text-color);
-    padding-bottom: 70px;
+    @include divider-bottom;
 
     display: flex;
     justify-content: space-between;
@@ -17,8 +18,7 @@
 
     &__line {
         height: 100px;
-        width: 1px;
-        background: var(--color-black);
+        @include line-v;
 
         @media (max-width: 1175px) {
             display: none;

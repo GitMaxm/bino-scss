@@ -1,10 +1,11 @@
+@use "../base/mixins" as *;
+
 .services {
-    padding: 35px 0;
+    @include section;
 }
 
 .services-wrapper {
-    border-bottom: 1px solid var(--text-color);
-    padding-bottom: 70px;
+    @include divider-bottom;
 
     display: flex;
     justify-content: space-between;
@@ -30,15 +31,12 @@
         margin-bottom: 23px;
     }
 
-    button {
+    .learn-more {
         margin-top: 39px;
     }
 }
 
 .services-list {
-    // display: flex;
-    // flex-wrap: wrap;
-    // justify-content: flex-end;
     position: relative;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -119,10 +117,7 @@
             gap: 5px;
 
             color: var(--text-color);
-
-            &:hover {
-                opacity: 0.7;
-            }
+            @include hover-opacity;
         }
     }
 }

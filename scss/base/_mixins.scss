@@ -1,0 +1,49 @@
+// Плавное приглушение ссылки или кнопки при наведении.
+// Гейтинг hover:hover не даёт подсветке залипать на тач-устройствах.
+@mixin hover-opacity($opacity: 0.7) {
+    transition: opacity 160ms ease;
+
+    @media (hover: hover) {
+        &:hover {
+            opacity: $opacity;
+        }
+    }
+}
+
+// Вертикальная линия-разделитель между колонками
+@mixin line-v {
+    width: 1px;
+    background: var(--color-black);
+}
+
+// Горизонтальная линия-разделитель между карточками
+@mixin line-h {
+    height: 1px;
+    background: var(--color-black);
+}
+
+// Фоновая картинка с фиксированной высотой и скруглением
+@mixin cover-img($height) {
+    height: $height;
+    border-radius: 15px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+// Базовый вертикальный отступ секции
+@mixin section {
+    padding: 35px 0;
+}
+
+// Колонка на флексах
+@mixin flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+// Разделительная черта снизу обёртки секции
+@mixin divider-bottom($pad: 70px) {
+    border-bottom: 1px solid var(--text-color);
+    padding-bottom: $pad;
+}

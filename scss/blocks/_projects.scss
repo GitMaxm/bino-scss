@@ -1,5 +1,7 @@
+@use "../base/mixins" as *;
+
 .projects {
-    padding: 35px 0;
+    @include section;
 
     @media (max-width: 750px) {
         padding: 20px 0;
@@ -7,8 +9,7 @@
 }
 
 .projects-wrapper {
-    border-bottom: 1px solid var(--text-color);
-    padding-bottom: 70px;
+    @include divider-bottom;
 
     display: flex;
     justify-content: space-between;
@@ -26,8 +27,7 @@
     }
 
     &__line {
-        width: 1px;
-        background: var(--color-black);
+        @include line-v;
 
         @media (max-width: 1260px) {
             display: none;
@@ -48,21 +48,19 @@
         margin-bottom: 23px;
     }
 
-    button {
+    .learn-more {
         margin-top: 39px;
     }
 }
 
 .projects-list {
-    display: flex;
-    flex-direction: column;
+    @include flex-column;
     gap: 20px;
     max-width: 600px;
     width: 100%;
 
     &__line {
-        height: 1px;
-        background: var(--color-black);
+        @include line-h;
     }
 
     &__block {
@@ -77,12 +75,7 @@
     }
 
     &__img {
-        border-radius: 15px;
-        height: 150px;
-        background-size: cover;
-        background-repeat: no-repeat;
-        background-position: center;
-
+        @include cover-img(150px);
         transition:
             height 0.3s ease,
             opacity 0.3s ease;
@@ -127,8 +120,6 @@
             padding: 5px 13px;
         }
 
-        &:hover {
-            opacity: 0.7;
-        }
+        @include hover-opacity;
     }
 }

@@ -12,9 +12,10 @@ function closeNav() {
 }
 
 navBtn.onclick = function () {
-	nav.classList.toggle('mobile-nav--open');
-	menuIcon.classList.toggle('nav-icon--active');
-	document.body.classList.toggle('no-scroll');
+	const isOpen = nav.classList.toggle('mobile-nav--open');
+	menuIcon.classList.toggle('nav-icon--active', isOpen);
+	document.body.classList.toggle('no-scroll', isOpen);
+	navBtn.setAttribute('aria-expanded', String(isOpen));
 };
 
 // Получаем все ссылки внутри меню
@@ -24,6 +25,7 @@ const navLinks = document.querySelectorAll('.mobile-nav a');
 navLinks.forEach(function (link) {
 	link.addEventListener('click', function () {
 		closeNav(); // Закрываем меню при клике на ссылку
+		navBtn.setAttribute('aria-expanded', 'false');
 	});
 });
 

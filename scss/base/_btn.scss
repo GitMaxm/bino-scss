@@ -1,3 +1,5 @@
+@use "./mixins" as *;
+
 .btn {
     padding: 10px 18px;
     color: var(--color-white);
@@ -17,9 +19,7 @@
         }
     }
 
-    &:hover {
-        opacity: 0.7;
-    }
+    @include hover-opacity;
 }
 
 @mixin transition($property: all, $duration: 0.45s, $ease: cubic-bezier(0.65, 0, 0.076, 1)) {
@@ -36,6 +36,10 @@
     text-decoration: none;
     background: transparent;
     padding: 0;
+
+    // Кнопки-CTA теперь ссылки-якоря: без явного цвета браузер
+    // красит их в link/visited-цвета
+    color: var(--color-black);
 
     &.learn-more {
         width: 14rem;
@@ -87,6 +91,7 @@
             margin: 0 0 0 1.85rem;
             font-weight: 500;
             text-transform: uppercase;
+            color: var(--color-black);
 
             display: flex;
             justify-content: center;
@@ -94,17 +99,19 @@
         }
     }
     &:hover {
-        .circle {
-            width: 100%;
-            .icon {
-                &.arrow {
-                    background: var(--color-white);
-                    transform: translate(1rem, 0);
+        @media (hover: hover) {
+            .circle {
+                width: 100%;
+                .icon {
+                    &.arrow {
+                        background: var(--color-white);
+                        transform: translate(1rem, 0);
+                    }
                 }
             }
-        }
-        .button-text {
-            color: var(--color-white);
+            .button-text {
+                color: var(--color-white);
+            }
         }
     }
 }

@@ -1,3 +1,5 @@
+@use "../base/mixins" as *;
+
 .header-nav {
     ul {
         text-transform: uppercase;
@@ -12,9 +14,7 @@
         align-items: center;
         gap: 5px;
 
-        &:hover {
-            opacity: 0.7;
-        }
+        @include hover-opacity;
     }
 }
 .nav-link--active {
