@@ -24,6 +24,16 @@
 
 <body>
 
+    <!-- Спрайт стрелок: символы для use, цвет наследуется от текста -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true">
+        <symbol id="icon-arrow-ne" viewBox="0 0 15 15">
+            <path d="M2.5 12.5 L12.5 2.5 M5 2.5 H12.5 V10" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        </symbol>
+        <symbol id="icon-arrow-e" viewBox="0 0 11 10">
+            <path d="M0.5 5 H10 M6.5 1.5 L10 5 L6.5 8.5" stroke="currentColor" stroke-width="1.4" fill="none"/>
+        </symbol>
+    </svg>
+
     <!-- Шапка -->
     <header class="header">
         <div class="container">
@@ -64,7 +74,7 @@
 
             <div class="header-content">
                 <h1 class="header-content__title">Our digital agency from any service provided</h1>
-                <img class="header-content__img" src="./img/header/01.png" alt="Сотрудница BINO идёт по лестнице офиса">
+                <img class="header-content__img" src="./img/header/01.png" alt="Женщина в деловой одежде поднимается по лестнице с телефоном">
 
                 <div class="header-description">
                     <div class="header-description__wrapper">
@@ -90,7 +100,7 @@
                     </div>
 
                     <div class="header-description__img">
-                        <img src="./img/header/02.png" alt="Основатели BINO обсуждают проект за ноутбуком">
+                        <img src="./img/header/02.png" alt="Двое мужчин обсуждают работу в офисе за ноутбуком">
                     </div>
 
                 </div>
@@ -165,8 +175,7 @@
                             <div class="services-list__content">
                                 <h3>BRANDING</h3>
                                 <p>Logos, brand systems and guidelines that make your business recognisable across every channel.</p>
-                                <a href="#!">READ MORE <img src="./img/services/decor/arrow-read.png"
-                                        alt="Стрелка для кнопки читать больше"></a>
+                                <a href="#!">READ MORE <svg width="15" height="15" aria-hidden="true"><use href="#icon-arrow-ne"></use></svg></a>
                             </div>
                         </div>
 
@@ -177,8 +186,7 @@
                             <div class="services-list__content">
                                 <h3>UI DESIGN</h3>
                                 <p>Interfaces that are clean, fast and pleasant to use — designed around your customers, not around trends.</p>
-                                <a href="#!">READ MORE <img src="./img/services/decor/arrow-read.png"
-                                        alt="Стрелка для кнопки читать больше"></a>
+                                <a href="#!">READ MORE <svg width="15" height="15" aria-hidden="true"><use href="#icon-arrow-ne"></use></svg></a>
                             </div>
                         </div>
 
@@ -189,8 +197,7 @@
                             <div class="services-list__content">
                                 <h3>MARKETING</h3>
                                 <p>Campaigns and content that reach the right people and turn attention into loyal customers.</p>
-                                <a href="#!">READ MORE <img src="./img/services/decor/arrow-read.png"
-                                        alt="Стрелка для кнопки читать больше"></a>
+                                <a href="#!">READ MORE <svg width="15" height="15" aria-hidden="true"><use href="#icon-arrow-ne"></use></svg></a>
                             </div>
                         </div>
 
@@ -202,8 +209,7 @@
                             <div class="services-list__content">
                                 <h3>CONTENT</h3>
                                 <p>Copy, photography and media that tell your story clearly and consistently at every touchpoint.</p>
-                                <a href="#!">READ MORE <img src="./img/services/decor/arrow-read.png"
-                                        alt="Стрелка для кнопки читать больше"></a>
+                                <a href="#!">READ MORE <svg width="15" height="15" aria-hidden="true"><use href="#icon-arrow-ne"></use></svg></a>
                             </div>
                         </div>
 
@@ -246,8 +252,7 @@
                                 <h4>Digital Agency</h4>
                                 <button type="button" class="projects-list__btn">
                                     VIEW
-                                    <img src="./img/projects/decor/arrow.png"
-                                        alt="стрелка на кнопке, элемент декорации">
+                                    <svg width="11" height="10" aria-hidden="true"><use href="#icon-arrow-e"></use></svg>
                                 </button>
                             </div>
                         </div>
@@ -262,8 +267,7 @@
                                 <h4>Digital Agency</h4>
                                 <button type="button" class="projects-list__btn">
                                     VIEW
-                                    <img src="./img/projects/decor/arrow.png"
-                                        alt="стрелка на кнопке, элемент декорации">
+                                    <svg width="11" height="10" aria-hidden="true"><use href="#icon-arrow-e"></use></svg>
                                 </button>
                             </div>
                         </div>
@@ -278,8 +282,7 @@
                                 <h4>Digital Agency</h4>
                                 <button type="button" class="projects-list__btn">
                                     VIEW
-                                    <img src="./img/projects/decor/arrow.png"
-                                        alt="стрелка на кнопке, элемент декорации">
+                                    <svg width="11" height="10" aria-hidden="true"><use href="#icon-arrow-e"></use></svg>
                                 </button>
                             </div>
                         </div>
