@@ -1,1 +1,36 @@
-Макет сайта: https://www.figma.com/design/IgmyaKuIZ8rnuPVN8DWNAU/BINO-DigitalAgencyWebsite-(Copy)-(Copy)?node-id=1-2&node-type=frame&t=oIqE5Tg1biBLE5Jm-0
+# bino-scss
+
+Одностраничный сайт цифрового агентства BINO: каталог услуг, проекты с раскрывающимися карточками, блок новостей и контакты. Статический HTML + SCSS, без сборщиков и менеджера пакетов.
+
+## Стек
+
+HTML5, SCSS (dart-sass).
+
+## Запуск
+
+Сборка стилей выполняется разово через npx, без менеджера пакетов:
+
+```bash
+npx sass scss/main.scss css/main.css --no-source-map
+npx sass scss/main.scss css/main.min.css --style=compressed --no-source-map
+```
+
+Локальный просмотр — любым статическим сервером, например:
+
+```bash
+python3 -m http.server
+```
+
+## Структура
+
+- `index.html` — разметка страницы
+- `scss/main.scss` — входная точка стилей
+- `scss/base/` — переменные, сброс, контейнеры, кнопки, анимации
+- `scss/blocks/` — стили секций: шапка, клиенты, услуги, проекты, новости, подвал
+- `js/` — мобильное меню и переключение карточек проектов
+- `css/` — скомпилированные стили (обычный и минифицированный)
+- `img/` — изображения по секциям
+
+## Деплой
+
+GitHub Pages раздаёт корень ветки `main`: после правок в `scss/` нужно пересобрать `css/` и закоммитить артефакты.
